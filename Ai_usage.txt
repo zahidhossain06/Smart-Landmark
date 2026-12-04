@@ -1,0 +1,12 @@
+AI USAGE DECLARATION
+====================
+Tool: Claude Code (Anthropic) was used as a coding assistant.
+
+What the AI did
+- a draft guide for me
+- helping me understand in debugging issues and sorting the server issues
+
+
+Prompts used (summary)
+- "Follow the exam guideline and share a guideline on this task"
+- "network connection is present but unable to connect serverconnection timeout"
