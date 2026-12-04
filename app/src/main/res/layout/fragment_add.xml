@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Add landmark" android:textSize="20sp" android:textStyle="bold" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:hint="Title">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="textCapWords" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:hint="Latitude">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/lat" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="numberSigned|numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginStart="8dp" android:hint="Longitude">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/lon" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="numberSigned|numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/gps_button" style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Use my current location" />
+
+        <ImageView
+            android:id="@+id/preview"
+            android:layout_width="match_parent" android:layout_height="160dp"
+            android:layout_marginTop="8dp" android:background="#EEEEEE" android:scaleType="centerCrop" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/pick_button" style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Choose image" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/save_button"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Save landmark" />
+        <ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:indeterminate="true" android:visibility="gone" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Deleted landmarks" android:textSize="20sp"
+            android:textStyle="bold" />
+        <TextView android:id="@+id/deleted_empty" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Nothing deleted" android:textColor="#757575" />
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/deleted_list"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false" />
+    </LinearLayout>
+</ScrollView>
